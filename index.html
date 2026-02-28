@@ -1,60 +1,178 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
+
 <head>
   <meta charset="UTF-8">
-  <title>Rodolfo</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rodolfo: Dog Runner Adventure</title>
+  <!-- Importing modern typography -->
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="css/styles.css">
 </head>
-<body style="font-family: Arial, sans-serif; max-width: 720px; margin: 40px auto; line-height: 1.6;">
-  
-  <h1>Rodolfo</h1>
 
-  <p>
-    Rodolfo is a mobile runner game about a brave dog who gets lost during a vacation and tries to find the way back home.
-  </p>
+<body>
 
-  <h2>About the Game</h2>
-  <p>
-    Run across different environments, avoid obstacles, collect items, and help Rodolfo travel safely back home. The game is designed to provide a simple, engaging, and family-friendly experience.
-  </p>
+  <!-- Header / Navigation -->
+  <header class="header">
+    <div class="container header-container">
+      <div class="logo">
+        <img src="img/app_icon.png" alt="Rodolfo App Icon" class="logo-img">
+        <span class="logo-text">Rodolfo</span>
+      </div>
+      <nav class="nav">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#features" class="nav-link">Features</a>
+        <a href="#gameplay" class="nav-link">Gameplay</a>
+        <a href="#contact" class="nav-link btn-primary">Get the Game</a>
+      </nav>
+    </div>
+  </header>
 
-  <h2>Contact</h2>
-  <p>
-    For support or inquiries, please contact:
-    <br>
-    <strong>Email:</strong> ourcoolideas@gmail.com
-  </p>
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container hero-container">
+      <div class="hero-content">
+        <span class="badge">New Release!</span>
+        <h1 class="hero-title">Rodolfo: <br><span class="highlight">Dog Runner Adventure</span></h1>
+        <p class="hero-description">
+          A fun and heartwarming dog runner game where you help a brave lost puppy find his way back home. Run through
+          colorful environments, avoid obstacles, and collect items in this exciting endless runner adventure!
+        </p>
+        <div class="hero-buttons">
+          <a href="#contact" class="btn btn-primary"><i class="fa-brands fa-google-play"></i> Get it on Play Store</a>
+          <a href="#gameplay" class="btn btn-secondary">See Gameplay <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </div>
+      <div class="hero-image-container">
+        <img src="img/featured.png" alt="Rodolfo Featured Art" class="hero-image pulse-animation">
+      </div>
+    </div>
+  </section>
 
-  <h2>Privacy Policy</h2>
+  <!-- About Section -->
+  <section id="about" class="about section">
+    <div class="container">
+      <div class="section-header text-center">
+        <h2 class="section-title">The Journey Home</h2>
+        <p class="section-subtitle">
+          Rodolfo must jump, dodge, and stay safe while traveling across different areas on his journey home. This
+          casual runner game is easy to play and designed especially for kids and families who enjoy simple, engaging
+          gameplay.
+        </p>
+      </div>
+    </div>
+  </section>
 
-  <p>
-    Rodolfo does not collect, store, or share personal data directly.
-  </p>
+  <!-- Features Section -->
+  <section id="features" class="features section bg-light">
+    <div class="container">
+      <div class="section-header text-center">
+        <h2 class="section-title">🐾 Game Features</h2>
+      </div>
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon"><i class="fa-solid fa-dog"></i></div>
+          <h3 class="feature-title">Charming Adventure</h3>
+          <p class="feature-text">Play as Rodolfo in a heartwarming and fun dog adventure game.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon"><i class="fa-solid fa-person-running"></i></div>
+          <h3 class="feature-title">Classic Mechanics</h3>
+          <p class="feature-text">Enjoy classic runner game mechanics with smooth, responsive controls.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon"><i class="fa-solid fa-earth-americas"></i></div>
+          <h3 class="feature-title">Explore Worlds</h3>
+          <p class="feature-text">Run through vibrant and diverse environments on your journey.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon"><i class="fa-solid fa-bolt"></i></div>
+          <h3 class="feature-title">Avoid Obstacles</h3>
+          <p class="feature-text">React quickly to overcome challenges and jump over obstacles.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon"><i class="fa-solid fa-gift"></i></div>
+          <h3 class="feature-title">Collect Items</h3>
+          <p class="feature-text">Gather cool items and helpful boosts to run further.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon"><i class="fa-solid fa-users"></i></div>
+          <h3 class="feature-title">Family Friendly</h3>
+          <p class="feature-text">A perfect kids game that can be enjoyed offline anytime, anywhere!</p>
+        </div>
+      </div>
+    </div>
+  </section>
 
-  <p>
-    This game uses Google AdMob to display advertisements. AdMob may collect and process certain data such as device information, advertising identifiers, IP address, and interaction data in order to provide personalized or non-personalized ads.
-  </p>
+  <!-- Gameplay Carousel Section -->
+  <section id="gameplay" class="carousel-section section">
+    <div class="container">
+      <div class="section-header text-center">
+        <h2 class="section-title">Gameplay</h2>
+        <p class="section-subtitle">Take a peek at Rodolfo's action-packed adventure.</p>
+      </div>
 
-  <p>
-    The data collected by AdMob is handled according to Google's Privacy Policy:
-    <br>
-    https://policies.google.com/privacy
-  </p>
+      <div class="carousel-container">
+        <div class="carousel-track">
+          <div class="carousel-slide active"><img src="img/01.png" alt="Gameplay screenshot 1"></div>
+          <div class="carousel-slide"><img src="img/02.png" alt="Gameplay screenshot 2"></div>
+          <div class="carousel-slide"><img src="img/03.png" alt="Gameplay screenshot 3"></div>
+          <div class="carousel-slide"><img src="img/04.png" alt="Gameplay screenshot 4"></div>
+          <div class="carousel-slide"><img src="img/05.png" alt="Gameplay screenshot 5"></div>
+        </div>
 
-  <p>
-    Rodolfo does not use any additional analytics tools.
-  </p>
+        <button class="carousel-button prev" aria-label="Previous image"><i
+            class="fa-solid fa-chevron-left"></i></button>
+        <button class="carousel-button next" aria-label="Next image"><i class="fa-solid fa-chevron-right"></i></button>
 
-  <p>
-    Users may opt out of personalized advertising through their device settings.
-  </p>
+        <div class="carousel-nav">
+          <button class="carousel-indicator active" data-slide="0"></button>
+          <button class="carousel-indicator" data-slide="1"></button>
+          <button class="carousel-indicator" data-slide="2"></button>
+          <button class="carousel-indicator" data-slide="3"></button>
+          <button class="carousel-indicator" data-slide="4"></button>
+        </div>
+      </div>
+    </div>
+  </section>
 
-  <p>
-    This privacy policy may be updated in the future if application features change.
-  </p>
+  <!-- Call to Action / Contact -->
+  <section id="contact" class="cta section">
+    <div class="container cta-container">
+      <div class="cta-content">
+        <h2 class="cta-title">Help Rodolfo complete his journey!</h2>
+        <p class="cta-subtitle">If you love dog games, endless runner games, and light adventure experiences, Rodolfo is
+          the perfect game for you.</p>
+        <a href="https://play.google.com/store/apps/details?id=com.ourcoolideas.dogrunner"
+          class="btn btn-primary btn-large"><i class="fa-brands fa-google-play"></i> Download Now</a>
+      </div>
+    </div>
+  </section>
 
-  <p>
-    Last updated: February 2026
-  </p>
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-container">
+      <div class="footer-info">
+        <div class="logo">
+          <img src="img/app_icon.png" alt="Rodolfo App Icon" class="logo-img">
+          <span class="logo-text">Rodolfo</span>
+        </div>
+        <p class="footer-email">Contact: <a href="mailto:ourcoolideas@gmail.com">ourcoolideas@gmail.com</a></p>
+      </div>
+      <div class="footer-links">
+        <a href="policy.html">Privacy Policy</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; <span id="year"></span> OurCoolIdeas. All rights reserved.</p>
+    </div>
+  </footer>
 
+  <script src="js/script.js"></script>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
 </body>
+
 </html>
